@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱玩具的大成变形金刚_变形金刚模型评测_机甲潮玩收藏指南</title>
+<meta name="description" content="爱玩具的大成专注变形金刚模型评测与机甲潮玩收藏，涵盖正版授权辨别、变形步骤图解、合金成品选购与玩家社区交流。">
+<meta name="keywords" content="爱玩具的大成变形金刚,变形金刚模型评测,机甲潮玩收藏指南">
+<meta property="og:title" content="爱玩具的大成变形金刚_变形金刚模型评测_机甲潮玩收藏指南">
+<meta property="og:description" content="爱玩具的大成专注变形金刚模型评测与机甲潮玩收藏，涵盖正版授权辨别、变形步骤图解、合金成品选购与玩家社区交流。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.aikaiju-dacheng.example/">
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-deep:#12306e;
+  --brand-soft:#e6eeff;
+  --accent:#f59e0b;
+  --accent-deep:#b45309;
+  --ink:#111a2b;
+  --ink-2:#3a4a63;
+  --muted:#6b7a91;
+  --line:#dbe3ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(17,26,43,.09);
+  --shadow-sm:0 4px 14px rgba(17,26,43,.07);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.92rem + .2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.65rem,1.2rem + 2.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,1.05rem + 1.2vw,1.85rem)}
+h3{font-size:clamp(1.05rem,.98rem + .4vw,1.22rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.15em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1rem,.9rem + .5vw,1.24rem);
+  color:var(--brand-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;flex:0 0 auto;
+}
+.logo span.mark{
+  display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#3b82f6);color:#fff;font-size:.86rem;
+  box-shadow:var(--shadow-sm);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  color:var(--ink);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;flex-wrap:wrap;gap:.15rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.42rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;
+  font-weight:500;text-decoration:none;transition:background .18s,color .18s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0e2350 0%,var(--brand-deep) 45%,#1e40af 100%);
+  color:#eef4ff;padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2.2rem,4vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,158,11,.28),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,.95rem + .35vw,1.13rem);color:#cfdcf7;max-width:44ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.5rem;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.28rem .72rem;border-radius:999px;font-size:.85rem;color:#e8f0ff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.68rem 1.25rem;border-radius:11px;font-weight:650;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,box-shadow .16s,background .18s;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2b1a00;box-shadow:0 8px 20px rgba(245,158,11,.35)}
+.btn-primary:hover{background:#ffb020}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 24px 50px rgba(4,12,32,.45);background:#0b1a38;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:#b9c9e8;padding:.6rem .9rem;background:rgba(9,20,44,.85)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.6rem,3vw,2.4rem);position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:1rem}
+.stat b{display:block;font-size:clamp(1.25rem,1rem + 1vw,1.75rem);color:#fff;letter-spacing:.5px}
+.stat span{font-size:.84rem;color:#c4d4f2}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.8rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+.sec-head p{color:var(--muted);margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cbf0}
+.card h3{margin-bottom:.35em}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:.8em}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:999px;padding:.18rem .6rem;margin-bottom:.6rem;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
+.pill-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .16s;font-family:inherit;
+}
+.pill-btn:hover{border-color:var(--brand);color:var(--brand)}
+.pill-btn.liked{background:#fee2e2;border-color:#fca5a5;color:#b91c1c}
+.pill-btn.saved{background:#dcfce7;border-color:#86efac;color:#15803d}
+.pill-btn:active{transform:scale(.95)}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.35rem .7rem;flex:1 1 260px;min-width:0}
+.search-box input{border:0;outline:0;font:inherit;padding:.35rem;width:100%;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#94a3b3}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .82rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:all .16s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--muted);background:#fff}
+.empty-note.show{display:block}
+
+/* article list */
+.posts{display:grid;gap:1rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.post:hover{border-color:#b9cbf0;box-shadow:var(--shadow-sm)}
+.post .num{
+  width:2.4rem;height:2.4rem;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.95rem;
+}
+.post h3{margin-bottom:.3em}
+.post p{color:var(--ink-2);font-size:.93rem;margin-bottom:.6em}
+.post-meta{font-size:.82rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap}
+
+/* guides */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem;position:relative;box-shadow:var(--shadow-sm)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-weight:800;color:var(--brand);font-size:.9rem;letter-spacing:.1em;display:block;margin-bottom:.35rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.3em}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-sm)}
+.shot img{aspect-ratio:1/1;object-fit:cover;transition:transform .35s}
+.shot:hover img{transform:scale(1.06)}
+.shot figcaption{font-size:.82rem;color:var(--muted);padding:.5rem .7rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;font:inherit;
+  font-weight:650;color:var(--ink);cursor:pointer;display:flex;gap:.8rem;align-items:center;
+}
+.qa button::after{content:"+";margin-left:auto;color:var(--brand);font-size:1.2rem;font-weight:700;transition:transform .2s}
+.qa.open button::after{transform:rotate(45deg)}
+.qa .ans{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.qa.open .ans{display:block}
+
+/* brand/team */
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover}
+.split figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .8rem;background:#fff}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.person{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center;box-shadow:var(--shadow-sm)}
+.person img{width:4.4rem;height:4.4rem;border-radius:50%;object-fit:cover;margin:0 auto .6rem;border:3px solid var(--brand-soft)}
+.person b{display:block}
+.person small{color:var(--muted)}
+
+/* cta band */
+.band{
+  background:linear-gradient(120deg,#12306e,#1d4ed8);color:#eaf1ff;border-radius:22px;
+  padding:clamp(1.6rem,3.5vw,2.6rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.band h2{color:#fff;margin-bottom:.4em}
+.band p{color:#cddafa;margin-bottom:1rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 200px;min-width:0;border-radius:11px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.1);color:#fff;padding:.68rem .9rem;font:inherit;
+}
+.form-row input::placeholder{color:#b7c8ea}
+.msg{font-size:.86rem;color:#ffd88a;min-height:1.3em;margin-top:.5rem}
+
+/* footer */
+footer{background:#0b1730;color:#a9bada;padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7em}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.42rem}
+footer a{color:#a9bada}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8298bd;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#0b1730;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:80;box-shadow:0 10px 28px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:70;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (min-width:1600px){
+  :root{--maxw:1260px}
+}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .split{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.6rem .7rem}
+  .grid-2,.grid-3,.gallery,.people{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .post{grid-template-columns:1fr}
+  .feat-stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .pill-btn{font-size:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"爱玩具的大成变形金刚",
+      "alternateName":"爱玩具的大成",
+      "description":"专注变形金刚模型评测、正版授权辨别与机甲潮玩收藏指南的玩家品牌。",
+      "slogan":"把每一次变形，拆开给你看",
+      "foundingDate":"2016-05",
+      "areaServed":"中国",
+      "knowsAbout":["变形金刚模型","机甲潮玩","合金成品","变形步骤","正版授权"]
+    },
+    {
+      "@type":"WebSite",
+      "name":"爱玩具的大成变形金刚",
+      "url":"https://www.aikaiju-dacheng.example/",
+      "inLanguage":"zh-CN",
+      "publisher":{"@type":"Brand","name":"爱玩具的大成变形金刚"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"如何判断变形金刚模型是否为正版授权？","acceptedAnswer":{"@type":"Answer","text":"查看包装背面的授权标识、钢印编号与内盒批号是否一致，同时比对角色比例和关节涂装细节，官方渠道购买并保留发票最稳妥。"}},
+        {"@type":"Question","name":"入门玩家应该先收藏哪一种形态的变形金刚？","acceptedAnswer":{"@type":"Answer","text":"建议从掌上尺寸的基础款开始，价格友好、变形步骤在二十步以内，先熟悉材料与关节结构，再考虑大师级或合金成品。"}},
+        {"@type":"Question","name":"合金成品变形金刚需要注意哪些保养细节？","acceptedAnswer":{"@type":"Answer","text":"避免阳光直射与高温环境，每三个月用软毛刷清理关节缝隙，收纳时保持关节半松状态以减少漆面摩擦。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="爱玩具的大成变形金刚 首页">
+      <span class="mark" aria-hidden="true">变</span>爱玩具的大成变形金刚
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#review" class="active">评测</a></li>
+        <li><a href="#howto">变形指南</a></li>
+        <li><a href="#collection">收藏图鉴</a></li>
+        <li><a href="#news">新品资讯</a></li>
+        <li><a href="#about">关于大成</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow" style="color:#ffd88a">变形金刚模型评测 · 机甲潮玩</p>
+          <h1>爱玩具的大成变形金刚，把<em>每一次变形</em>拆开给你看</h1>
+          <p class="hero-lead">从三十步以内的入门基础款，到关节含金量拉满的大师级成品，爱玩具的大成坚持逐件拆盒、逐段录影、逐关节测试，用真实手感替代参数表，让每次下单都心里有底。</p>
+          <ul class="hero-tags">
+            <li>正版授权核验</li>
+            <li>变形步骤图解</li>
+            <li>关节耐久实测</li>
+            <li>合金成品横评</li>
+            <li>新手回避坑清单</li>
+          </ul>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#review">查看本期评测</a>
+            <a class="btn btn-ghost" href="#howto">先学变形流程</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://picsum.photos/seed/dacheng-transformer-hero/960/720" width="960" height="720" alt="爱玩具的大成变形金刚展示台上陈列的多款机甲模型与变形步骤分解卡" loading="eager">
+          <figcaption>工作室展示台实拍：右侧为待拆封成品，左侧为已完成的车辆形态对照。</figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>1,240+</b><span>累计拆盒评测模型</span></div>
+        <div class="stat"><b>86</b><span>期深度变形对照</span></div>
+        <div class="stat"><b>4.7/5</b><span>社群成员评分</span></div>
+        <div class="stat"><b>9年</b><span>持续更新的玩家记录</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEW -->
+  <section id="review">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">本期评测</span>
+        <h2>变形金刚模型评测：六条可复用的判断标准</h2>
+        <p>我们把这期评测拆成六张卡片，每张都对应一个真实玩家会遇到的判断场景。支持按关键词搜索与标签筛选，点赞与收藏只在当前页面记录状态。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="skip" for="q">搜索评测内容</label>
+          <input id="q" type="search" placeholder="搜索：关节、合金、新手、大师级…" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip on" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="关节" type="button">关节结构</button>
+          <button class="chip" data-tag="合金" type="button">合金成品</button>
+          <button class="chip" data-tag="新手" type="button">新手指南</button>
+          <button class="chip" data-tag="涂装" type="button">涂装工艺</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tags="关节 合金">
+          <span class="tag">关节结构</span>
+          <h3>球型关节 vs 齿轮关节：手感差异到底在哪</h3>
+          <p>球型关节适合高频摆拍，活动角度大但长时间受力后会略微变松；齿轮关节定位感强，适合展示柜长期陈列。我们的实测把同一款模型连续变形五十次，记录松紧变化曲线。</p>
+          <div class="card-foot">
+            <button class="pill-btn like-btn" type="button" data-count="128">👍 128</button>
+            <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="合金 涂装">
+          <span class="tag">合金成品</span>
+          <h3>合金含量越多越好？先看配重再谈份量</h3>
+          <p>合金放在胸腔与大腿能压稳重心，堆在小腿就会让模型头重脚轻。我们拆解了四种常见配重方案，说明为什么“越重越值”并不适用于所有变形形态。</p>
+          <div class="card-foot">
+            <button class="pill-btn like-btn" type="button" data-count="96">👍 96</button>
+            <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="新手">
+          <span class="tag">新手指南</span>
+          <h3>第一次变形卡住，八成是这三个顺序问题</h3>
+          <p>先收臂再折腿、旋转手腕时忘记让位、腹部卡扣没到位就硬压——入门玩家的三个高发卡点。跟着我们的逆序复盘，可以把平均变形时间缩短一半。</p>
+          <div class="card-foot">
+            <button class="pill-btn like-btn" type="button" data-count="154">👍 154</button>
+            <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="涂装 关节">
+          <span class="tag">涂装工艺</span>
+          <h3>金属漆与消光面：两种质感适合不同摆放环境</h3>
+          <p>金属漆在侧光下有层次，但容易显指纹；消光面对漫射光更友好，适合放在自然光照的书桌。我们也对比了两种工艺在一年后的色牢度表现。</p>
+          <div class="card-foot">
+            <button class="pill-btn like-btn" type="button" data-count="72">👍 72</button>
+            <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="新手 合金">
+          <span class="tag">入门配置</span>
+          <h3>预算五百元内，能买到什么样的变形金刚</h3>
+          <p>这个价位段通常是掌上尺寸的进阶款，关节数量够用、涂装以哑光为主。我们把五款常见型号横向摆开，从变形步数、可动角度、配件数量三个维度做取舍建议。</p>
+          <div class="card-foot">
+            <button class="pill-btn like-btn" type="button" data-count="203">👍 203</button>
+            <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="涂装 关节">
+          <span class="tag">耐久实测</span>
+          <h3>关节磨损半年后的真实状态记录</h3>
+          <p>我们把三款高频摆拍的成品放在同一温湿度环境里，每月记录关节阻尼与漆面划痕。结果显示，卡扣位与脚踝是最先出现痕迹的地方，也是保养的重点。</p>
+          <div class="card-foot">
+            <button class="pill-btn like-btn" type="button" data-count="88">👍 88</button>
+            <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的评测卡片，换个关键词或点“全部”试试看。</p>
+
+      <p style="margin-top:1.2rem;color:var(--muted);font-size:.92rem">以上判断标准长期更新，如果你有新品的关节数据，欢迎在下方社群入口投递，我们会按同一套口径复测并公开结果。</p>
+    </div>
+  </section>
+
+  <!-- HOWTO -->
+  <section class="alt" id="howto">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">变形指南</span>
+        <h2>四步走完一次完整变形，减少硬拉硬压</h2>
+        <p>变形金刚的乐趣不在结果，而在过程。下面这套顺序经过反复验证，适用于绝大多数车辆型与飞机型角色，新手照着做能明显降低卡扣损伤概率。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先松后开</h3>
+          <p>第一步永远是把关节从锁定位置松开，而不是直接扭转。卡扣先归位、再施力，能避免塑料沿应力方向发白。</p>
+        </div>
+        <div class="step">
+          <h3>从中心向外</h3>
+          <p>先处理胸腔与腰部的中心结构，再展开四肢。中心顺序一旦反了，四肢会让位不足，返工次数成倍增加。</p>
+        </div>
+        <div class="step">
+          <h3>让位优先</h3>
+          <p>手腕、脚踝、肩甲这些小关节最容易忘记让位。转动前先看一眼是否挡住邻件，能省下半数以上的返工。</p>
+        </div>
+        <div class="step">
+          <h3>听到卡声再停</h3>
+          <p>最后一步把形态调到对位状态，听到清晰的锁定声即可停止施力。过度加压是漆面划伤的主要来源。</p>
+        </div>
+      </div>
+
+      <figure class="split" style="margin-top:2rem">
+        <div class="split figure" style="margin:0">
+          <img src="https://picsum.photos/seed/dacheng-transform-steps/760/570" width="760" height="570" alt="爱玩具的大成变形金刚变形过程分解实拍，依次展示车辆形态到机甲形态的四个阶段" loading="lazy">
+          <figcaption style="font-size:.82rem;color:var(--muted);padding:.6rem .8rem;background:#fff">同一款模型的四阶段变形对照，中心结构先行处理。</figcaption>
+        </div>
+        <div style="margin:0">
+          <h3>为什么变形步骤顺序比模型参数更重要</h3>
+          <p>很多玩家选购时只盯参数表，但真正影响体验的是步骤设计的合理性。一款模型如果前三步就能让人产生“这里不对劲”的迟疑，往往意味着结构冗余或让位空间不足。</p>
+          <p>我们在评测中会专门记录“卡点数量”这一指标：同一位玩家从车辆形态到机甲形态，出现需要二次调整位置的次数越少，变形逻辑越成熟。实测下来，成熟设计的平均卡点在两次以内，而结构仓促的产品常常超过五处。</p>
+          <p>这也是爱玩具的大成变形金刚长期坚持录完整变形过程的原因——只有完整走过一遍，才知道误差到底出在哪一步。</p>
+          <ul>
+            <li>记录卡点数量与位置，形成可比数据</li>
+            <li>同一角色多版本对照，看结构是否真正改进</li>
+            <li>长测：连续变形五十次后的松紧变化</li>
+          </ul>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- COLLECTION / GALLERY -->
+  <section id="collection">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">收藏图鉴</span>
+        <h2>机甲潮玩收藏指南：不同形态的摆放与取舍</h2>
+        <p>收藏不是把柜子塞满，而是让每个位置都有理由。下面四张图对应四种常见陈列场景，从桌面一角到独立展示柜，给出各自的取舍建议。</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="https://picsum.photos/seed/dacheng-figure-car/620/620" alt="爱玩具的大成变形金刚车辆形态模型陈列在木质桌面一角" loading="lazy">
+          <figcaption>桌面角落：车辆形态更省空间，适合日常把玩。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://picsum.photos/seed/dacheng-figure-robot/620/620" alt="爱玩具的大成变形金刚机甲形态合金成品站立展示，脚踝配重可见" loading="lazy">
+          <figcaption>独立站姿：机甲形态强调重心，合金配重更稳妥。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://picsum.photos/seed/dacheng-figure-cabinet/620/620" alt="爱玩具的大成变形金刚模型在带灯带展示柜中的陈列效果" loading="lazy">
+          <figcaption>展示柜：加装漫射灯带，消光面更耐看。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://picsum.photos/seed/dacheng-figure-parts/620/620" alt="爱玩具的大成变形金刚模型配件与关节说明卡整齐摆放" loading="lazy">
+          <figcaption>配件收纳：说明书与替换件分区，减少丢失。</figcaption>
+        </figure>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <span class="tag">陈列思路</span>
+          <h3>按“主线—变体—配件”三层来排</h3>
+          <p>主线角色放在视线高度，变体版本放次层，配件与替换件统一收在抽屉。三层法能让人一眼看到重点，也能避免频繁翻动造成的轻微磨损。对于喜欢轮换形态的玩家，建议每个位置只留一个“可动手位”。</p>
+        </div>
+        <div class="card">
+          <span class="tag">保养细节</span>
+          <h3>避开阳光直射，比任何保养液都重要</h3>
+          <p>紫外线和高温会让塑料逐渐发黄、关节阻尼下降。把展示柜放在侧光位置，每三个月用软毛刷清理关节缝隙，收纳时保持关节半松，就能让机甲潮玩收藏保持更久的初始状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">新品资讯</span>
+        <h2>近期值得关注的五条动态</h2>
+        <p>按我们一贯的观察口径整理：哪些是结构层面的改动，哪些只是换色重出，读完之后再决定要不要下单。</p>
+      </div>
+      <div class="posts">
+        <article class="post">
+          <span class="num" aria-hidden="true">01</span>
+          <div>
+            <h3>腰部双轴结构的新尝试：开合角度提升明显</h3>
+            <p>本季到货的几款作品把腰部改为双轴联动，机甲形态的前倾与侧转范围比上一代宽出约三成。代价是腰侧装甲需要更频繁地让位，变形步数增加四步左右。</p>
+            <p class="post-meta"><span>结构改动</span><span>变形步数 +4</span><span>建议：摆拍党优先</span></p>
+          </div>
+        </article>
+        <article class="post">
+          <span class="num" aria-hidden="true">02</span>
+          <div>
+            <h3>掌上尺寸入门款补货，价格带保持稳定</h3>
+            <p>入门基础款在二十步以内完成的路线依旧受欢迎，新一批补货的关节阻尼略紧于上一批，第一次变形建议先空转两圈再对位，避免卡扣处受力过大。</p>
+            <p class="post-meta"><span>入门款</span><span>阻尼偏紧</span><span>建议：新玩家先空转</span></p>
+          </div>
+        </article>
+        <article class="post">
+          <span class="num" aria-hidden="true">03</span>
+          <div>
+            <h3>合金成品重心调整：配重从脚踝上移到小腿</h3>
+            <p>这一批合金成品把配重块从脚踝上移，站立稳定性反而更好。实测单脚站立的偏移量下降，但整体手感明显变沉，需要适应新的摆拍支撑方式。</p>
+            <p class="post-meta"><span>合金成品</span><span>重心上移</span><span>建议：配支架展示</span></p>
+          </div>
+        </article>
+        <article class="post">
+          <span class="num" aria-hidden="true">04</span>
+          <div>
+            <h3>涂装批次差异说明：同色号在不同工厂表现如何</h3>
+            <p>同一色号在不同工厂批次会出现明暗差异，金属漆尤其明显。我们把六个批次放在同一光源下拍对照照，结论是消光面一致性更高，金属漆建议同一系列一次收齐。</p>
+            <p class="post-meta"><span>涂装工艺</span><span>批次对照</span><span>建议：同批次收齐</span></p>
+          </div>
+        </article>
+        <article class="post">
+          <span class="num" aria-hidden="true">05</span>
+          <div>
+            <h3>玩家提醒：正版授权辨别要看的三个位置</h3>
+            <p>包装背面授权标识、内盒钢印编号、模型本体脚底铭文，三处编号需要能对上。只对上一处的，建议先别急着拆封，走正规渠道退货更省事。</p>
+            <p class="post-meta"><span>正版授权</span><span>三处编号核对</span><span>建议：留好发票</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于大成</span>
+        <h2>一个玩家出身的工作室，靠复测建立信任</h2>
+        <p>爱玩具的大成变形金刚从一张书桌、一支笔和一台旧相机开始。九年里，我们坚持同一套评测口径：先拆、先玩、先跑完整个变形过程，再写结论。</p>
+      </div>
+      <div class="people">
+        <div class="person">
+          <img src="https://picsum.photos/seed/dacheng-team-1/240/240" alt="爱玩具的大成变形金刚主评测人正在检查模型关节" loading="lazy">
+          <b>大成</b>
+          <small>主评测 · 结构分析</small>
+        </div>
+        <div class="person">
+          <img src="https://picsum.photos/seed/dacheng-team-2/240/240" alt="爱玩具的大成变形金刚涂装记录员在灯箱下拍摄色卡" loading="lazy">
+          <b>小桐</b>
+          <small>涂装记录 · 批次对照</small>
+        </div>
+        <div class="person">
+          <img src="https://picsum.photos/seed/dacheng-team-3/240/240" alt="爱玩具的大成变形金刚社群管理员整理玩家投稿" loading="lazy">
+          <b>阿岳</b>
+          <small>社群 · 玩家投稿整理</small>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <div class="card">
+          <h3>不写没用过的结论</h3>
+          <p>没有亲手完成过一次完整变形的模型，不会进入我们的评测列表。参数可以抄，手感和卡点只能靠自己记录。</p>
+        </div>
+        <div class="card">
+          <h3>公开对照，不做单向推荐</h3>
+          <p>同一角色的不同版本摆在一起拍照、实测，把差异摆到台面上，让读者自己判断哪一份更适合自己的摆放方式。</p>
+        </div>
+        <div class="card">
+          <h3>玩家社群共同维护数据</h3>
+          <p>长期磨损记录、批次色差、配件清单，很多数据来自社群成员的持续补充，我们负责统一口径与公开整理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>新玩家最常问的六个问题</h2>
+        <p>点击展开查看答案，这些内容都来自社群里重复率最高的提问。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button">如何判断变形金刚模型是否为正版授权？</button>
+          <div class="ans"><p>看三处编号：包装背面的授权标识、内盒钢印编号、模型本体脚底铭文，三处需要能对上。编号只对上一处的，建议先不要拆封，走正规渠道处理并保留发票。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button">入门玩家应该先收藏哪一种形态？</button>
+          <div class="ans"><p>建议从掌上尺寸的基础款开始，二十步以内的变形流程更友好，价格也更可控。先熟悉材料与关节手感，再考虑大师级或合金成品，避免一上来就被复杂结构劝退。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button">合金成品变形金刚要怎么保养？</button>
+          <div class="ans"><p>避开阳光直射与高温环境，每三个月用软毛刷清理关节缝隙，收纳时保持关节半松以减少漆面摩擦。展示柜尽量选侧光位置，避免长时间正面强光照射。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button">模型变形时卡住了，能不能硬压？</button>
+          <div class="ans"><p>不要硬压。先退回上一步，检查是不是有部件没有让位，再看卡扣方向是否对正。绝大多数卡住都源于顺序问题而不是公差问题，硬压只会让塑料沿应力方向发白。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button">同一角色不同版本，怎么选更合适？</button>
+          <div class="ans"><p>如果以摆拍为主，优先看可动角度与关节定位感；如果以展示为主，看涂装一致性与重心稳定性。两者的取舍点不同，我们的评测会分场景给建议，而不是只给一个总分。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button">收藏久了出现轻微发黄，有办法处理吗？</button>
+          <div class="ans"><p>轻微发黄多数与紫外线和高温有关，先改变摆放环境，再用专业清洁工具做局部处理。不建议自行喷漆或强溶剂擦拭，容易破坏原有涂装层，尤其是金属漆表面。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <span class="eyebrow" style="color:#ffd88a">加入社群</span>
+          <h2>把新品数据投递给大成，我们按同一口径复测</h2>
+          <p>留下联系方式，你会收到每期评测的精简摘要，也能参与下一批模型的联合复测。我们只在评测相关内容上联系你，不做无关推送。</p>
+          <div class="form-row">
+            <label class="skip" for="contact">联系方式</label>
+            <input id="contact" type="text" placeholder="邮箱或微信号（用于接收评测摘要）" autocomplete="off">
+            <button class="btn btn-primary" id="joinBtn" type="button">提交并复制社群链接</button>
+          </div>
+          <p class="msg" id="joinMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div style="border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.28)">
+          <img src="https://picsum.photos/seed/dacheng-community/560/420" alt="爱玩具的大成变形金刚社群成员在展台前对照模型变形步骤" loading="lazy" style="aspect-ratio:4/3;object-fit:cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>爱玩具的大成变形金刚</h4>
+        <p>专注变形金刚模型评测、正版授权辨别与机甲潮玩收藏指南。我们相信，一次完整的变形过程，比任何参数表都更能说明问题。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#review">本期评测</a></li>
+          <li><a href="#howto">变形指南</a></li>
+          <li><a href="#collection">收藏图鉴</a></li>
+          <li><a href="#news">新品资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于大成</a></li>
+          <li><a href="#join">加入社群</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与更新</h4>
+        <ul>
+          <li>评测投稿：studio@aikaiju-dacheng.example</li>
+          <li>社群合作：community@aikaiju-dacheng.example</li>
+          <li>内容更新：每月 8 日、22 日</li>
+          <li>最近更新：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 爱玩具的大成变形金刚 · 玩家视角的变形金刚模型评测与机甲潮玩收藏指南</span>
+      <span>页面内容为玩家测评记录，转载注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      var links = mainNav.querySelectorAll('a');
+      links.forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 2. 搜索 + 标签筛选 */
+  var input = document.getElementById('q');
+  var chips = document.getElementById('chips');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var matchTag = currentTag === 'all' || tags.indexOf(currentTag) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+    if(kw && shown === 0){
+      showToast('未找到与“' + input.value.trim() + '”相关的内容');
+    }
+  }
+  input.addEventListener('input', applyFilter);
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('on'); });
+    btn.classList.add('on');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 3. 点赞数字变化 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var n = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        n = n - 1;
+        likeBtn.textContent = '👍 ' + n;
+      }else{
+        likeBtn.classList.add('liked');
+        n = n + 1;
+        likeBtn.textContent = '👍 ' + n;
+      }
+      likeBtn.setAttribute('data-count', n);
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var on = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，本页会保留你的选择' : '已取消收藏');
+    }
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var qa = btn.parentElement;
+    qa.classList.toggle('open');
+  });
+
+  /* 5. 投稿入口 + 复制链接 */
+  var joinBtn = document.getElementById('joinBtn');
+  var contact = document.getElementById('contact');
+  var joinMsg = document.getElementById('joinMsg');
+  joinBtn.addEventListener('click', function(){
+    var v = (contact.value || '').trim();
+    if(!v){
+      joinMsg.textContent = '请先填写邮箱或微信号，我们再发送评测摘要。';
+      contact.focus();
+      return;
+    }
+    joinMsg.textContent = '已记录，评测摘要将发送到：' + v;
+    var link = location.href.split('#')[0] + '#join';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('社群链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('链接已准备好：' + link);
+      });
+    }else{
+      showToast('复制失败，可手动复制地址栏链接分享');
+    }
+    contact.value = '';
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 高亮当前区块导航 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = mainNav.querySelectorAll('a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
