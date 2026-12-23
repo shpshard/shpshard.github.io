@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手机视频网_手机视频免费观看_竖屏短视频在线播放</title>
+<meta name="description" content="手机视频网提供手机视频免费观看与竖屏短视频在线播放服务，涵盖短剧、影视片段、生活记录与创作者内容，高清流畅、无广告干扰。">
+<meta name="keywords" content="手机视频网,手机视频,竖屏短视频,手机上看视频,免费观看手机视频">
+<meta name="author" content="手机视频网">
+<meta name="theme-color" content="#0f2d6b">
+<link rel="canonical" href="https://www.shoujishipin.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "手机视频网",
+  "alternateName": "手机视频在线播放平台",
+  "url": "https://www.shoujishipin.example/",
+  "description": "手机视频网专注手机视频免费观看与竖屏短视频在线播放，提供短剧、影视片段、生活记录与原创作者内容。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.shoujishipin.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "手机视频网",
+  "url": "https://www.shoujishipin.example/",
+  "logo": "https://www.shoujishipin.example/logo.png",
+  "slogan": "掌心里的高清剧场",
+  "foundingDate": "2019-05-18",
+  "areaServed": "CN",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户服务",
+    "email": "service@shoujishipin.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#0f2d6b;
+    --brand-2:#1a4fc7;
+    --brand-3:#3f7cf7;
+    --accent:#ef6a3d;
+    --accent-soft:#ffe8dd;
+    --ink:#161d2e;
+    --ink-2:#4b5670;
+    --neutral-bg:#f4f6fb;
+    --surface:#ffffff;
+    --line:#e2e8f4;
+    --ok:#12855b;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(15,45,107,.10);
+    --shadow-lg:0 18px 50px rgba(15,45,107,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--neutral-bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;margin:0;padding:0;}
+  h1,h2,h3,h4{margin:0;line-height:1.3;letter-spacing:.2px;}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+  /* 顶部信息条 */
+  .topbar{
+    background:linear-gradient(90deg,var(--brand),#123d8f 55%,var(--brand-2));
+    color:#eaf1ff;
+    font-size:.82rem;
+    padding:.5rem 0;
+  }
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:center;justify-content:space-between;}
+  .topbar strong{color:#fff;font-weight:600;}
+
+  /* 头部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;gap:1rem;
+    padding:.75rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:1.24rem;font-weight:800;color:var(--brand);
+    letter-spacing:.4px;white-space:nowrap;
+  }
+  .logo-mark{
+    width:2.1rem;height:2.1rem;border-radius:.62rem;
+    background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+    display:grid;place-items:center;color:#fff;flex:none;
+    box-shadow:0 6px 16px rgba(26,79,199,.35);
+  }
+  .logo-mark::before{
+    content:"";width:0;height:0;border-style:solid;
+    border-width:.42rem 0 .42rem .68rem;
+    border-color:transparent transparent transparent #fff;
+    margin-left:.16rem;
+  }
+  .nav-toggle{
+    margin-left:auto;display:none;
+    background:#fff;border:1px solid var(--line);color:var(--brand);
+    width:2.6rem;height:2.4rem;border-radius:.6rem;cursor:pointer;
+    font-size:1.1rem;line-height:1;
+  }
+  .nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;align-items:center;}
+  .nav-links a{
+    padding:.45rem .7rem;border-radius:.55rem;
+    font-size:.95rem;color:var(--ink-2);transition:.2s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:#eaf0fd;color:var(--brand-2);outline:none;}
+  .nav-links a.cta{
+    background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+    color:#fff;font-weight:600;box-shadow:0 6px 18px rgba(26,79,199,.28);
+  }
+  .nav-links a.cta:hover{filter:brightness(1.08);background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;}
+
+  /* 首屏 */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 88% -12%,rgba(63,124,247,.34),transparent 62%),
+      radial-gradient(700px 380px at 6% 110%,rgba(239,106,61,.22),transparent 60%),
+      linear-gradient(160deg,#0d2560,#123a8c 58%,#1a4fc7);
+    color:#eaf1ff;
+    padding:3.4rem 0 3.2rem;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:48px 48px;pointer-events:none;opacity:.5;
+  }
+  .hero-grid{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:.4rem;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    color:#fff;font-size:.8rem;padding:.28rem .78rem;border-radius:999px;
+  }
+  .badge::before{content:"";width:.42rem;height:.42rem;border-radius:50%;background:#6ee7a8;box-shadow:0 0 0 4px rgba(110,231,168,.2);}
+  .hero h1{
+    font-size:clamp(1.7rem,3.6vw,2.72rem);
+    margin:1rem 0 .9rem;color:#fff;
+  }
+  .hero h1 em{font-style:normal;color:#ffc9a8;}
+  .hero p.lead{color:#c9d8f8;font-size:1.02rem;max-width:36em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.72rem 1.35rem;border-radius:.7rem;font-weight:600;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+  }
+  .btn-primary{background:linear-gradient(135deg,#ff8352,var(--accent));color:#fff;box-shadow:0 10px 24px rgba(239,106,61,.36);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(239,106,61,.44);}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);}
+  .btn:focus-visible{outline:3px solid #ffd7c2;outline-offset:2px;}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.9rem;
+    border-top:1px solid rgba(255,255,255,.18);padding-top:1.2rem;
+  }
+  .hero-stats div strong{display:block;font-size:1.42rem;color:#fff;}
+  .hero-stats div span{font-size:.82rem;color:#b9cbf2;}
+
+  .phone{
+    background:linear-gradient(160deg,#0a1d44,#123a8c);
+    border:1px solid rgba(255,255,255,.22);
+    border-radius:1.6rem;padding:.62rem;box-shadow:var(--shadow-lg);
+    transform:rotate(-2deg);transition:.4s;
+  }
+  .phone:hover{transform:rotate(0deg) translateY(-6px);}
+  .phone-screen{border-radius:1.2rem;overflow:hidden;background:#08173a;position:relative;}
+  .phone-screen img{aspect-ratio:9/16;object-fit:cover;width:100%;}
+  .phone-cap{
+    position:absolute;left:0;right:0;bottom:0;padding:.9rem;
+    background:linear-gradient(to top,rgba(4,14,38,.94),rgba(4,14,38,.05));
+    color:#fff;font-size:.84rem;
+  }
+  .phone-cap b{display:block;font-size:.95rem;}
+
+  /* 通用区块 */
+  section{padding:3.4rem 0;}
+  .sec-head{max-width:46em;margin-bottom:2rem;}
+  .kicker{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.4px;
+    color:var(--brand-2);background:#e6eefc;padding:.25rem .7rem;border-radius:999px;
+    text-transform:uppercase;
+  }
+  .sec-head h2{font-size:clamp(1.4rem,2.4vw,1.95rem);margin:.7rem 0 .6rem;}
+  .sec-head p{color:var(--ink-2);margin:0;}
+  .alt{background:#fff;}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+
+  /* 卡片 */
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;transition:.26s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d8f8;}
+  .card-media{position:relative;overflow:hidden;background:#0d2560;}
+  .card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+  .card:hover .card-media img{transform:scale(1.06);}
+  .tag{
+    position:absolute;left:.7rem;top:.7rem;z-index:1;
+    background:rgba(8,23,58,.76);color:#dbe7ff;font-size:.74rem;
+    padding:.2rem .6rem;border-radius:.45rem;backdrop-filter:blur(4px);
+  }
+  .card-body{padding:1.05rem 1.1rem 1.15rem;flex:1;display:flex;flex-direction:column;gap:.5rem;}
+  .card-body h3{font-size:1.03rem;}
+  .card-body p{font-size:.9rem;color:var(--ink-2);margin:0;}
+  .meta{display:flex;flex-wrap:wrap;gap:.5rem .9rem;font-size:.78rem;color:#7a869f;margin-top:auto;padding-top:.5rem;}
+  .like-btn{
+    margin-left:auto;border:1px solid var(--line);background:#f7f9ff;color:var(--ink-2);
+    border-radius:999px;padding:.16rem .62rem;font-size:.76rem;cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .like-btn:hover{border-color:var(--brand-3);color:var(--brand-2);}
+  .like-btn.liked{background:var(--accent-soft);border-color:#ffc3a6;color:#c1440f;font-weight:700;}
+
+  /* 筛选与搜索 */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:.9rem 1rem;margin-bottom:1.6rem;box-shadow:0 4px 16px rgba(15,45,107,.05);
+  }
+  .search-box{display:flex;gap:.5rem;flex:1 1 16rem;}
+  .search-box input{
+    flex:1;border:1px solid var(--line);border-radius:.6rem;padding:.62rem .85rem;
+    font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfcff;
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(63,124,247,.18);}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .chip{
+    border:1px solid var(--line);background:#f7f9ff;color:var(--ink-2);
+    border-radius:999px;padding:.38rem .92rem;font-size:.86rem;cursor:pointer;
+    font-family:inherit;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-3);color:var(--brand-2);}
+  .chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;border-color:transparent;font-weight:600;box-shadow:0 6px 16px rgba(26,79,199,.25);}
+  .empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 1rem;font-size:.95rem;}
+
+  /* 内容长文 */
+  .article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+  .panel{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem 1.6rem;transition:.25s;
+  }
+  .panel:hover{box-shadow:var(--shadow);border-color:#c9d8f8;}
+  .panel h3{font-size:1.1rem;margin-bottom:.6rem;color:var(--brand);}
+  .panel p{font-size:.95rem;color:var(--ink-2);}
+  .panel ul{margin:.6rem 0 0;display:flex;flex-direction:column;gap:.42rem;}
+  .panel li{
+    position:relative;padding-left:1.1rem;font-size:.93rem;color:var(--ink-2);
+  }
+  .panel li::before{
+    content:"";position:absolute;left:0;top:.62em;width:.4rem;height:.4rem;
+    border-radius:50%;background:var(--brand-3);
+  }
+
+  /* 数据条 */
+  .metrics{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    margin-top:2rem;
+  }
+  .metric{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.1rem;text-align:center;transition:.25s;
+  }
+  .metric:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .metric b{display:block;font-size:1.6rem;color:var(--brand-2);line-height:1.2;}
+  .metric span{font-size:.85rem;color:var(--ink-2);}
+
+  /* FAQ */
+  .faq{display:flex;flex-direction:column;gap:.8rem;}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.2s;
+  }
+  .faq-item.open{border-color:var(--brand-3);box-shadow:0 8px 24px rgba(26,79,199,.12);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+  }
+  .faq-q:hover{color:var(--brand-2);}
+  .faq-q::after{
+    content:"+";font-size:1.2rem;color:var(--brand-3);transition:transform .25s;flex:none;
+  }
+  .faq-item.open .faq-q::after{content:"–";}
+  .faq-a{
+    display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem;
+  }
+  .faq-item.open .faq-a{display:block;}
+
+  /* 行动区 */
+  .cta-band{
+    background:linear-gradient(135deg,#0f2d6b,#1a4fc7 70%,#2f6ae8);
+    color:#eaf1ff;border-radius:1.4rem;padding:2.4rem;
+    display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+    position:relative;overflow:hidden;
+  }
+  .cta-band::after{
+    content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(239,106,61,.42),transparent 65%);
+    right:-140px;top:-160px;pointer-events:none;
+  }
+  .cta-band h2{color:#fff;font-size:clamp(1.35rem,2.3vw,1.9rem);margin-bottom:.6rem;}
+  .cta-band p{color:#c3d4f7;margin:0;}
+  .cta-form{position:relative;z-index:1;display:flex;flex-direction:column;gap:.7rem;}
+  .cta-form input{
+    border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+    color:#fff;border-radius:.62rem;padding:.72rem .9rem;font-size:.94rem;font-family:inherit;
+  }
+  .cta-form input::placeholder{color:#a9bfea;}
+  .cta-form input:focus{outline:none;border-color:#ffc9a8;box-shadow:0 0 0 3px rgba(239,106,61,.28);}
+  .form-msg{font-size:.84rem;color:#ffd7c2;min-height:1.2em;}
+
+  /* 页脚 */
+  footer.site{
+    background:#0b1f47;color:#b8c8ea;padding:3rem 0 1.6rem;margin-top:2rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+  footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+  footer li{font-size:.88rem;margin-bottom:.5rem;}
+  footer a{color:#b8c8ea;transition:.2s;}
+  footer a:hover{color:#fff;}
+  .foot-about p{font-size:.88rem;line-height:1.8;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.82rem;color:#8296bd;
+  }
+
+  /* 浮层组件 */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:#0b1f47;color:#fff;padding:.7rem 1.2rem;border-radius:.7rem;
+    font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+    transition:.3s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;z-index:80;
+    width:2.9rem;height:2.9rem;border-radius:.8rem;border:1px solid var(--line);
+    background:#fff;color:var(--brand-2);box-shadow:var(--shadow);
+    cursor:pointer;font-size:1rem;display:grid;place-items:center;
+    opacity:0;pointer-events:none;transition:.3s;font-family:inherit;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--brand-2);color:#fff;transform:translateY(-3px);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem;}
+    .phone{max-width:340px;margin-inline:auto;transform:none;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .metrics{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta-band{grid-template-columns:1fr;padding:2rem;}
+  }
+  @media (max-width:768px){
+    body{font-size:.97rem;}
+    .nav{padding:.65rem 0;flex-wrap:wrap;}
+    .nav-toggle{display:block;}
+    .nav-links{
+      display:none;width:100%;flex-direction:column;align-items:stretch;
+      gap:.25rem;margin:0 0 .4rem;padding-top:.5rem;border-top:1px solid var(--line);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:.62rem .8rem;}
+    .nav-links a.cta{text-align:center;}
+    section{padding:2.4rem 0;}
+    .grid-3,.grid-2,.article-grid{grid-template-columns:1fr;}
+    .hero{padding:2.4rem 0 2.2rem;}
+    .hero-stats{grid-template-columns:1fr;gap:.5rem;}
+    .hero-stats div{display:flex;align-items:baseline;gap:.6rem;}
+    .metrics{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr;gap:1.4rem;}
+    .topbar .wrap{justify-content:flex-start;}
+    .filter-bar{padding:.8rem;}
+    .search-box{flex:1 1 100%;}
+  }
+  @media (max-width:480px){
+    .logo{font-size:1.1rem;}
+    .metrics{grid-template-columns:1fr;}
+    .card-body{padding:.95rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>手机视频网</strong> · 掌心里的高清剧场，随时随地手机视频免费观看</span>
+    <span>更新日期：2026年12月3日 · 每日新增 1,200+ 条竖屏短视频</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="手机视频网 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>手机视频网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#library">内容广场</a>
+      <a href="#guide">观看指南</a>
+      <a href="#insight">行业观察</a>
+      <a href="#faq">常见问题</a>
+      <a class="cta" href="#subscribe">创作者入驻</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">覆盖 iOS / Android / 鸿蒙 / 平板与车机</span>
+        <h1 id="heroTitle">手机视频网，把一部剧场装进<em>你的口袋</em></h1>
+        <p class="lead">手机视频网专注竖屏与横屏双轨播放的手机视频体验：短剧、影视片段、生活记录、知识科普与原创作者作品，在手机上点开即播、拖动即续。自适应码率让地铁里也不卡顿，1080P 与 HDR 剧目随时切换，夜间护眼模式保护长时间观看的眼睛。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">查看今日热门手机视频</a>
+          <a class="btn btn-ghost" href="#guide">了解观看与投屏指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6,800万+</strong><span>月活跃观看用户</span></div>
+          <div><strong>42万+</strong><span>在架手机视频节目</span></div>
+          <div><strong>99.2%</strong><span>播放成功率（移动网络）</span></div>
+        </div>
+      </div>
+      <div class="phone">
+        <div class="phone-screen">
+          <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=720&q=80" alt="用户在手机上观看竖屏短视频的手机视频网播放界面" loading="lazy" width="720" height="1280">
+          <div class="phone-cap">
+            <b>《候鸟计划》第 14 集</b>
+            <span>都市治愈短剧 · 竖屏 9:16 · 6分12秒</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容广场：筛选 + 搜索 + 点赞 -->
+  <section id="library" class="alt" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">内容广场</span>
+        <h2 id="libraryTitle">按类型找手机视频，三步定位你想看的那一条</h2>
+        <p>输入片名、作者或题材关键词，配合标签筛选，快速在手机视频网的片库中找到适配你当下心情的内容。每条手机视频都标注了清晰度、时长与更新节奏，方便通勤、午休与睡前分段观看。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-999px;">搜索手机视频</label>
+          <input id="searchInput" type="search" placeholder="搜索片名 / 作者 / 题材，例如：短剧、旅行、科普" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" id="filterChips" role="group" aria-label="按题材筛选">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" type="button" data-cat="生活" aria-pressed="false">生活</button>
+          <button class="chip" type="button" data-cat="科普" aria-pressed="false">科普</button>
+          <button class="chip" type="button" data-cat="旅行" aria-pressed="false">旅行</button>
+          <button class="chip" type="button" data-cat="运动" aria-pressed="false">运动</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="videoGrid">
+        <article class="card" data-cat="剧集" data-title="候鸟计划 都市治愈短剧 顾南">
+          <div class="card-media">
+            <span class="tag">剧集</span>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" alt="都市治愈短剧《候鸟计划》在手机视频网播放的剧照" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《候鸟计划》都市治愈短剧</h3>
+            <p>讲述深夜便利店店员与常客之间的十二个温暖故事，每集约六分钟，适配手机竖屏观看，通勤路上刚好一集。</p>
+            <div class="meta">
+              <span>顾南工作室</span><span>更新至 14 集</span>
+              <button class="like-btn" type="button" data-likes="1248">赞 1248</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="一人食的第三百天 厨房 生活记录">
+          <div class="card-media">
+            <span class="tag">生活</span>
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" alt="生活记录类手机视频中展示的单人厨房与家常菜" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《一人食的第三百天》</h3>
+            <p>用一部手机记录独居生活里的每一顿晚饭，从采购到出锅完整呈现，画面清爽，适合睡前放松观看。</p>
+            <div class="meta">
+              <span>厨房里的阿栗</span><span>已更 300 期</span>
+              <button class="like-btn" type="button" data-likes="963">赞 963</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科普" data-title="一分钟看懂云层 气象 科普">
+          <div class="card-media">
+            <span class="tag">科普</span>
+            <img src="https://images.unsplash.com/photo-1534088568595-a066f410bcda?auto=format&fit=crop&w=800&q=80" alt="科普类手机视频讲解云层与天气变化时的天空画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《一分钟看懂云层》</h3>
+            <p>把气象知识压缩进六十秒，用实拍云图加简洁字幕讲清十种常见云的成因，孩子和通勤族都看得进去。</p>
+            <div class="meta">
+              <span>山河气象社</span><span>更新至 68 期</span>
+              <button class="like-btn" type="button" data-likes="1506">赞 1506</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旅行" data-title="沿海岸线走一百公里 旅行 纪实">
+          <div class="card-media">
+            <span class="tag">旅行</span>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="旅行纪实类手机视频拍摄的海岸线与浪花" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《沿海岸线走一百公里》</h3>
+            <p>手机竖屏纪实，记录七天徒步见闻，附带路线节点与补给点说明，想出发的人可以直接照着走。</p>
+            <div class="meta">
+              <span>路野在路上</span><span>全 7 集</span>
+              <button class="like-btn" type="button" data-likes="2034">赞 2034</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="运动" data-title="办公室十分钟拉伸 运动 健康">
+          <div class="card-media">
+            <span class="tag">运动</span>
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" alt="运动健康类手机视频示范的办公室肩颈拉伸动作" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《办公室十分钟拉伸》</h3>
+            <p>针对久坐人群设计，全程无需器械，一集十分钟，碎片时间在工位旁跟着做，动作分解标注清晰。</p>
+            <div class="meta">
+              <span>体态研究所</span><span>更新至 45 期</span>
+              <button class="like-btn" type="button" data-likes="1210">赞 1210</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="山海邮局 悬疑短剧">
+          <div class="card-media">
+            <span class="tag">剧集</span>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=80" alt="悬疑短剧《山海邮局》的夜间街景剧照" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《山海邮局》悬疑短剧</h3>
+            <p>一封信牵出三年前的旧案，每集结尾留有钩子，适合连续追看，横屏竖屏两版同时提供。</p>
+            <div class="meta">
+              <span>拾光影业</span><span>更新至 22 集</span>
+              <button class="like-btn" type="button" data-likes="1785">赞 1785</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的手机视频，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观看指南</span>
+        <h2 id="guideTitle">在手机上顺畅看视频，这五件事值得先设置好</h2>
+        <p>很多人抱怨手机视频加载慢、清晰度乱跳、流量莫名消耗，其实多数问题出在播放设置上。下面五条实用建议来自手机视频网的长期用户反馈整理。</p>
+      </div>
+
+      <div class="article-grid">
+        <div class="panel">
+          <h3>一、先选对清晰度档位</h3>
+          <p>在移动网络下建议选择「智能」档，系统会依据实时带宽在 480P 与 720P 之间平滑切换；连接 Wi-Fi 时切换为 1080P，画质差异在大屏手机上非常明显。若你使用的是老款机型，关闭 HDR 可明显降低解码压力。</p>
+          <ul>
+            <li>地铁、电梯等弱网场景：手动锁定 480P，减少缓冲</li>
+            <li>家用 Wi-Fi：开启 1080P 与高帧率，画面更顺</li>
+            <li>电量不足：开启省电解码，播放时长可提升约三成</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>二、用倍速和分段续航追长内容</h3>
+          <p>超过二十分钟的手机视频容易让人中途放弃。开启 1.25 倍速，同时利用播放器的续播记忆，下次点开直接回到上一次的位置。对剧集类内容，建议开启「连播下一集」并关闭自动退出全屏提示。</p>
+          <ul>
+            <li>知识科普类内容：1.5 倍速配合字幕，信息吸收效率更高</li>
+            <li>生活纪实类内容：原速观看，保留节奏感与现场氛围</li>
+            <li>短剧：1.25 倍速，单集时长压缩到五分钟以内</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>三、投屏与横竖屏的正确打开方式</h3>
+          <p>支持投屏的设备在播放页右上角会出现投放按钮，同一局域网内可一键镜像到电视或投影。需要注意的是，竖屏短视频投到 16:9 屏幕会左右留黑，建议使用「填充裁剪」模式，并保持字幕安全区可见。</p>
+          <ul>
+            <li>投屏前先确认路由器频段，5GHz 下画面延迟更低</li>
+            <li>横屏观看更适合宽画幅影视片段与自然风光内容</li>
+            <li>竖屏观看更适合短剧、舞蹈、健身与教学演示</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>四、管理流量与缓存，避免隐形开销</h3>
+          <p>手机视频的流量消耗比想象中高。建议在流量敏感时段关闭「自动预加载下一条」，并把缓存目录指向存储空间充足的区域。手机视频网提供的「仅 Wi-Fi 下载」开关，可以有效避免外出时被动缓存。</p>
+          <ul>
+            <li>1080P 每小时约消耗 1.6GB 至 2.4GB 流量</li>
+            <li>离线缓存建议选择夜间时段，速度更稳定</li>
+            <li>定期清理过期剧集缓存，为系统留出空间</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="metrics" aria-label="平台运行数据">
+        <div class="metric"><b>0.38s</b><span>平均起播响应时间</span></div>
+        <div class="metric"><b>5 档</b><span>自适应清晰度阶梯</span></div>
+        <div class="metric"><b>12 种</b><span>支持的终端适配方案</span></div>
+        <div class="metric"><b>24 小时</b><span>内容审核与值班响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业观察 -->
+  <section id="insight" class="alt" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">行业观察</span>
+        <h2 id="insightTitle">手机视频正在改变人们的观看习惯</h2>
+        <p>从客厅大屏到掌心小屏，观看场景的迁移带来了内容形态、剪辑节奏与叙事方式的一整套变化。手机视频网编辑团队整理了三个值得关注的方向。</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel">
+          <h3>竖屏叙事从「顺便看」变成「专门看」</h3>
+          <p>过去竖屏内容被视为大屏作品的补充，如今越来越多的创作者直接为竖屏构思分镜。手机视频网的数据显示，竖屏短剧的平均完播率已连续两年高于横屏内容，尤其在 18 至 35 岁人群中，单次观看时长从 4 分钟增长到 11 分钟。叙事结构随之调整：前五秒必须抛出矛盾，每两分钟安排一次转折，结尾留出强钩子引导追更。</p>
+          <p>这种节奏并非单纯的碎化，而是更贴近通勤、排队与睡前等真实场景。创作者在写脚本时，往往会先问一句：这段内容能不能在电梯运行的一次里讲明白？</p>
+        </div>
+
+        <div class="panel">
+          <h3>移动网络的提升，让高清不再稀缺</h3>
+          <p>随着 5G 覆盖与 Wi-Fi 6 普及，手机视频的清晰度天花板被显著抬高。1080P 已成为基础配置，4K 点播在高端机型上的占比也在上升。对观众而言，这意味着可以放心在手机上观看细节丰富的内容，比如手工制作、食材处理、乐器指法与地形航拍。</p>
+          <p>但清晰度并非越高越好。屏幕尺寸、手握距离与环境光共同决定了「足够的清晰度」。很多用户在弱光环境下打开 4K，反而看到更多噪点。选择合适的档位，比盲目追求参数更实用。</p>
+        </div>
+
+        <div class="panel">
+          <h3>创作者生态：从单人拍摄到小团队协作</h3>
+          <p>手机视频的创作门槛正在被持续拉低，但稳定更新的门槛依然存在。手机视频网观察到，坚持日更或周更三个月的团队，普遍完成了从「一人一台手机」到「分工拍摄、剪辑、运营」的结构化转型。选题库、素材命名规范与剪辑模板，成为维持更新质量的关键工具。</p>
+          <p>与此同时，观众对真实感的需求没有下降。过度修饰的画面与生硬的广告植入，会迅速拉低账号的完播率与关注转化。平台的推荐机制也在向「完播率 + 互动质量」倾斜，单纯堆砌画面已经难以获得持续曝光。</p>
+        </div>
+
+        <div class="panel">
+          <h3>观看体验的细节，决定用户是否留下来</h3>
+          <p>在手机上，体验的差距体现在极细的地方：音量是否与前一次一致、退出全屏后进度是否保留、字幕字号能否随系统设置变化、竖屏切换到横屏时画面是否闪断。这些细节单独看都不起眼，叠加在一起却决定了用户会不会再打开一次。</p>
+          <p>手机视频网在播放器上投入的精力，主要就是围绕这些「看不见的角落」：预加载下一段内容、记住每一条视频的倍速偏好、弱网时自动降低码率而不是直接报错。留得住人的往往不是功能多，而是不打断。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于手机视频网的观看与使用解答</h2>
+        <p>以下问题来自客服工单与用户社群的高频提问，点击问题即可展开查看详细说明。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机视频网需要注册账号才能观看吗？</button>
+          <div class="faq-a">大部分公开内容无需注册即可直接观看，播放页面的基础功能如清晰度切换、倍速与续播记忆均对访客开放。注册账号后可以使用收藏夹、观看历史同步与离线缓存管理功能，方便在手机与平板之间切换设备继续观看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些手机视频在竖屏和横屏之间切换时会闪一下？</button>
+          <div class="faq-a">这是播放器重新初始化解码器的正常过程。手机视频网在横竖屏切换时会保留当前播放进度与音轨位置，画面会有极短暂的重新适配。若希望减少这种不适，可以在设置中锁定单一方向，或直接在播放前选择横屏全屏模式。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机视频的清晰度选项为什么有时会自动降低？</button>
+          <div class="faq-a">开启「智能」清晰度后，播放器会持续监测当前网络带宽与丢包率。当带宽下降时自动切换到较低码率，以避免频繁缓冲与卡顿。这是为了保证观看连续性。若网络稳定，可以在播放页手动锁定 1080P，系统会尊重你的选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何把喜欢的手机视频投到电视上观看？</button>
+          <div class="faq-a">确认手机与电视处于同一局域网后，在播放页点击右上角的投放图标即可。支持主流投屏协议与部分电视品牌的自带投放。投屏过程中建议使用 5GHz 频段，能减少画面延迟。竖屏内容投屏时可在投屏设置中开启「填充裁剪」，避免两侧大面积留黑。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">创作者如何把作品提交到手机视频网？</button>
+          <div class="faq-a">可通过页面底部的「创作者入驻」入口提交作品信息，填写内容类型、更新计划与联系方式。审核团队会在三个工作日内完成首轮反馈。通过审核后即可获得上传后台，支持批量上传、封面自定义与章节标记，并能查看完播率、播放来源等数据。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">长时间用手机看视频，有哪些护眼建议？</button>
+          <div class="faq-a">建议开启平台的夜间护眼模式，降低蓝光与整体亮度；同时把字幕字号调大一档，减少用眼负担。观看超过二十分钟时，采用 20-20-20 原则休息，即每二十分钟看向六米外的物体二十秒。躺姿观看会加重眼部与颈椎负担，尽量保持屏幕略低于视线水平。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 / 创作者入驻 -->
+  <section id="subscribe" class="alt" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="subTitle">成为手机视频网的创作者，让你的竖屏作品被看见</h2>
+          <p>无论你是拍短剧、做生活记录、分享旅行见闻，还是科普专业内容，都可以在这里找到合适的观众。提交信息后，我们会为你匹配内容顾问，协助完成封面设计、章节拆分与更新节奏规划；入选作品还将获得首页推荐位与专题合集曝光的机会。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subMail" style="position:absolute;left:-999px;">联系邮箱</label>
+          <input id="subMail" type="email" placeholder="填写常用邮箱，接收审核与入驻说明" required>
+          <button class="btn btn-primary" type="submit">提交入驻意向</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <div class="logo" style="color:#fff;margin-bottom:.8rem;">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span>手机视频网</span>
+        </div>
+        <p>手机视频网是一个专注移动端的视频内容平台，提供手机视频免费观看、竖屏短视频在线播放与原创作者内容分发服务。我们相信，好内容不该被屏幕尺寸限制，也不该被传输速度拖累。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#library">竖屏短剧</a></li>
+          <li><a href="#library">生活记录</a></li>
+          <li><a href="#library">知识科普</a></li>
+          <li><a href="#library">旅行纪实</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">观看设置指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">投屏与离线缓存</a></li>
+          <li><a href="#subscribe">创作者入驻</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#top">平台简介</a></li>
+          <li><a href="#faq">内容审核说明</a></li>
+          <li><a href="#subscribe">联系与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 手机视频网 · 保留所有权利</span>
+      <span>内容由创作者提交并经过审核，手机视频观看需符合当地网络与版权规定</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* 2. 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#videoGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var title = (card.dataset.title || '') + ' ' + (card.textContent || '');
+      var kwOk = kw === '' || title.toLowerCase().indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim() !== ''){
+      showToast('已按关键词「' + searchInput.value.trim() + '」筛选手机视频');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 3. 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.likes, 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){ n += 1; btn.textContent = '已赞 ' + n; }
+      else { n -= 1; btn.textContent = '赞 ' + n; }
+      btn.dataset.likes = n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 5. 表单提交反馈 */
+  var subForm = document.getElementById('subForm');
+  var subMail = document.getElementById('subMail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subMail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请填写有效的邮箱地址，方便我们反馈审核结果。';
+      subMail.focus();
+      return;
+    }
+    formMsg.textContent = '已收到你的入驻意向，内容顾问将在三个工作日内与你联系。';
+    subMail.value = '';
+    showToast('入驻意向提交成功');
+  });
+
+  /* 6. Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(timer) clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
